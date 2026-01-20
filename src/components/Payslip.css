@@ -1,0 +1,107 @@
+/* Prevent horizontal overflow */
+body {
+  overflow-x: hidden;
+}
+
+.payslip-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Adjust the logo size */
+.logo img {
+  max-width: 120px; /* Reduced max width for logo */
+  height: auto;
+}
+
+/* Adjusting the layout for the header and other elements */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.address {
+  font-size: 0.8rem; /* Smaller font size for address */
+  color: gray;
+}
+
+.logout-button {
+  background-color: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 6px 12px; /* Reduced padding for logout button */
+  cursor: pointer;
+}
+
+/* Reduce form container size */
+.employee-info {
+  margin-top: 20px;
+  width: 80%; /* Limit form width to 80% of the container */
+  margin: 0 auto;
+}
+
+/* Adjust form group spacing */
+.form-group {
+  margin: 8px 0; /* Reduced margin for form groups */
+}
+
+/* Adjust input fields to be smaller */
+.form-group input {
+  padding: 6px; /* Reduced padding */
+  width: 100%; /* Keep inputs full-width but smaller */
+  margin: 4px 0; /* Reduced margin between inputs */
+  font-size: 0.85rem; /* Smaller font size */
+  box-sizing: border-box;
+}
+
+/* Error message styling */
+.error {
+  color: red;
+  font-size: 0.75rem; /* Smaller error text */
+}
+
+/* Adjusting the generated payslip container */
+.generated-payslip {
+  margin-top: 30px;
+  padding: 15px; /* Reduced padding */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.generated-payslip h2 {
+  text-align: center;
+  margin-bottom: 15px; /* Reduced margin */
+}
+
+.generated-payslip .employee-summary,
+.generated-payslip .earnings-section,
+.generated-payslip .deductions-section,
+.generated-payslip .net-payable {
+  margin-bottom: 15px; /* Reduced margin between sections */
+}
+
+/* Bold section titles */
+.section-title {
+  font-weight: bold;
+  font-size: 0.9rem; /* Smaller section title */
+}
+
+/* Submit button styling */
+.submit-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px; /* Reduced padding for submit button */
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 0.9rem; /* Smaller font size for button */
+}
+
+/* Optional: Make the form more compact on small screens */
+@media (max-width: 768px) {
+  .employee-info {
+    width: 90%; /* Make form width 90% for smaller screens */
+  }
+}
